@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+apps/web/dist/
+
+# env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
